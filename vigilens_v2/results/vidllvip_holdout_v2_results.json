@@ -1,0 +1,7 @@
+{
+  "dataset": "VidLLVIP Paired RGB+IR Frozen Holdout (Scenes 09 & 13, 3500 frames)",
+  "v1_norm_mse_auc": 58.08,
+  "v1_norm_mse_ap": 32.19,
+  "v2_manifold_transition_auc": 60.62,
+  "v2_manifold_transition_ap": 38.94
+}

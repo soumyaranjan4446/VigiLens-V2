@@ -1,0 +1,28 @@
+{
+  "track_med": 1.164201021194458,
+  "track_std": 0.5123505592346191,
+  "grid_med": 0.5307020545005798,
+  "grid_std": 0.8439817428588867,
+  "app_med": 0.10012878477573395,
+  "app_std": 0.00825170986354351,
+  "threshold_high": 1.2300200462341309,
+  "threshold_low": 0.6828222274780273,
+  "hold_frames": 15,
+  "percentile_high": 95.0,
+  "percentile_low": 80.0,
+  "weights": {
+    "track": 0.56,
+    "grid": 0.24,
+    "app": 0.2
+  },
+  "track_alert_threshold": 2.1865804195404053,
+  "normal_frames_calibrated": 596,
+  "track_train_loss": 0.028994505502739732,
+  "train_seconds": 12.477471899999728,
+  "train_ids": [
+    "Train001",
+    "Train002",
+    "Train003",
+    "Train004"
+  ]
+}

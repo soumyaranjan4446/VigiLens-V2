@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+dist/
+build/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# OS & Secrets
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+*.log
+
+# Heavy Media, Caches & Model Binaries
+data/
+Data/
+cache/
+checkpoints/
+demo_videos/
+Evaluation/
+artifacts/
+*.mp4
+*.avi
+*.mov
+*.pt
+*.pth
+*.onnx
+*.npy
+*.npz
+results/
+!vigilens_v2/results/
+!vigilens_v2/results/*.json

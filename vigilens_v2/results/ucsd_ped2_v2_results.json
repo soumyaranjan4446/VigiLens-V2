@@ -1,0 +1,233 @@
+{
+  "dataset": "UCSD Ped2 (True Official GT \u2014 all 12 Test Clips, 1648 pos / 362 neg)",
+  "v1_unified_auc": 69.11,
+  "v1_unified_ap": 86.57,
+  "v2_track_lstm_auc": 86.65,
+  "v2_grid_flow_auc": 70.76,
+  "v2_scene_app_auc": 69.6,
+  "v2_unified_auc": 87.33,
+  "v2_unified_ap": 97.23,
+  "operating_regimes": [
+    {
+      "name": "Calibrated (p95/p80)",
+      "threshold_high": 1.23,
+      "threshold_low": 0.6828,
+      "precision": 99.23,
+      "recall": 70.69,
+      "fpr": 2.49,
+      "f1": 0.8257,
+      "events_detected": 12,
+      "events_total": 12,
+      "event_recall": 100.0,
+      "mean_delay_frames": 7.67
+    },
+    {
+      "name": "Balanced High-Catch (p92/p75)",
+      "threshold_high": 1.0426,
+      "threshold_low": 0.5614,
+      "precision": 98.21,
+      "recall": 73.3,
+      "fpr": 6.08,
+      "f1": 0.8395,
+      "events_detected": 12,
+      "events_total": 12,
+      "event_recall": 100.0,
+      "mean_delay_frames": 7.42
+    },
+    {
+      "name": "Full-Sensitivity (p85/p70)",
+      "threshold_high": 0.7912,
+      "threshold_low": 0.4795,
+      "precision": 96.61,
+      "recall": 77.73,
+      "fpr": 12.43,
+      "f1": 0.8615,
+      "events_detected": 12,
+      "events_total": 12,
+      "event_recall": 100.0,
+      "mean_delay_frames": 6.0
+    }
+  ],
+  "per_clip": [
+    {
+      "sequence_id": "Test001",
+      "num_frames": 180,
+      "positive_frames": 120,
+      "normal_frames": 60,
+      "segments": [
+        [
+          60,
+          180
+        ]
+      ],
+      "v1_auc": 84.97,
+      "v2_auc": 85.79,
+      "v2_track_auc": 86.43
+    },
+    {
+      "sequence_id": "Test002",
+      "num_frames": 180,
+      "positive_frames": 86,
+      "normal_frames": 94,
+      "segments": [
+        [
+          94,
+          180
+        ]
+      ],
+      "v1_auc": 82.25,
+      "v2_auc": 99.94,
+      "v2_track_auc": 99.93
+    },
+    {
+      "sequence_id": "Test003",
+      "num_frames": 150,
+      "positive_frames": 146,
+      "normal_frames": 4,
+      "segments": [
+        [
+          0,
+          146
+        ]
+      ],
+      "v1_auc": 34.93,
+      "v2_auc": 91.78,
+      "v2_track_auc": 90.24
+    },
+    {
+      "sequence_id": "Test004",
+      "num_frames": 180,
+      "positive_frames": 150,
+      "normal_frames": 30,
+      "segments": [
+        [
+          30,
+          180
+        ]
+      ],
+      "v1_auc": 76.24,
+      "v2_auc": 96.42,
+      "v2_track_auc": 95.89
+    },
+    {
+      "sequence_id": "Test005",
+      "num_frames": 150,
+      "positive_frames": 129,
+      "normal_frames": 21,
+      "segments": [
+        [
+          0,
+          129
+        ]
+      ],
+      "v1_auc": 12.33,
+      "v2_auc": 92.99,
+      "v2_track_auc": 89.96
+    },
+    {
+      "sequence_id": "Test006",
+      "num_frames": 180,
+      "positive_frames": 159,
+      "normal_frames": 21,
+      "segments": [
+        [
+          0,
+          159
+        ]
+      ],
+      "v1_auc": 17.37,
+      "v2_auc": 89.04,
+      "v2_track_auc": 90.84
+    },
+    {
+      "sequence_id": "Test007",
+      "num_frames": 180,
+      "positive_frames": 135,
+      "normal_frames": 45,
+      "segments": [
+        [
+          45,
+          180
+        ]
+      ],
+      "v1_auc": 83.65,
+      "v2_auc": 92.64,
+      "v2_track_auc": 86.3
+    },
+    {
+      "sequence_id": "Test008",
+      "num_frames": 180,
+      "positive_frames": 180,
+      "normal_frames": 0,
+      "segments": [
+        [
+          0,
+          180
+        ]
+      ],
+      "v1_auc": null,
+      "v2_auc": null,
+      "v2_track_auc": null
+    },
+    {
+      "sequence_id": "Test009",
+      "num_frames": 120,
+      "positive_frames": 120,
+      "normal_frames": 0,
+      "segments": [
+        [
+          0,
+          120
+        ]
+      ],
+      "v1_auc": null,
+      "v2_auc": null,
+      "v2_track_auc": null
+    },
+    {
+      "sequence_id": "Test010",
+      "num_frames": 150,
+      "positive_frames": 150,
+      "normal_frames": 0,
+      "segments": [
+        [
+          0,
+          150
+        ]
+      ],
+      "v1_auc": null,
+      "v2_auc": null,
+      "v2_track_auc": null
+    },
+    {
+      "sequence_id": "Test011",
+      "num_frames": 180,
+      "positive_frames": 180,
+      "normal_frames": 0,
+      "segments": [
+        [
+          0,
+          180
+        ]
+      ],
+      "v1_auc": null,
+      "v2_auc": null,
+      "v2_track_auc": null
+    },
+    {
+      "sequence_id": "Test012",
+      "num_frames": 180,
+      "positive_frames": 93,
+      "normal_frames": 87,
+      "segments": [
+        [
+          87,
+          180
+        ]
+      ],
+      "v1_auc": 81.09,
+      "v2_auc": 69.92,
+      "v2_track_auc": 78.21
+    }
+  ]
+}
